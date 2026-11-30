@@ -15,7 +15,7 @@ spot: Eskişehir’de faaliyet gösteren Benli Geri Dönüşüm’ün yetkilisi 
   gibi görülmesi yerine planlı bir geri kazanım döngüsüne sokulması hem çevresel
   etkilerin sınırlandırılması hem de üretim maliyetlerinin kontrol altında
   tutulması açısından belirleyici bir rol oynuyor.
-section: roportaj
+section: gazete
 category: metal
 image: /fhaber/images/uploads/hasan-öztürk.jpg
 ---
