@@ -34,7 +34,6 @@ gallery:
   - /fhaber/images/uploads/img-3.jpg
   - /fhaber/images/uploads/img-4.jpg
   - /fhaber/images/uploads/img-5.jpg
-  - /fhaber/images/uploads/img-5.jpg
   - /fhaber/images/uploads/img-6.jpg
   - /fhaber/images/uploads/img-7.jpg
   - /fhaber/images/uploads/img-8.jpg
