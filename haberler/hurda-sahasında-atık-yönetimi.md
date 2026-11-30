@@ -106,3 +106,5 @@ captioned_gallery:
 ![Ayrıştırma tezgâhı ve küçük ölçekli metal, kablo ve mutfak gereci atıkları. İçerisinde bakır, alüminyum, sarı ve demir gibi farklı madenler barındıran bu parçaların el emeğiyle tek tek ayrıştırılması, geri dönüşüm verimliliğinin artırılması açısından önem taşıyor.](/fhaber/images/uploads/img-10.jpg)
 
 ![Kullanım dışı kalmış tüplü ve düz ekran televizyonlar ile monitörlerin toplandığı elektronik atık bölümü. İçerdikleri devre kartları, cam ve ağır metaller nedeniyle elektronik atık sınıfına giren bu cihazların, çevreye zarar vermemesi için diğer metal hurdalardan ayrı olarak biriktirilmesi ve özel bertaraf süreçlerine yönlendirilmesi gerekiyor.](/fhaber/images/uploads/img-11.jpg)
+
+Hazırlayan : Berke DERMAN
