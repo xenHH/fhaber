@@ -63,3 +63,5 @@ captioned_gallery:
 ![Gün içerisinde yemek yemiş bir öğrenci, atmak üzere paketleri toplu hâlde tutuyor.](/fhaber/images/uploads/11.-fotoğraf.jpg)
 
 ![Gece saatlerinde boşaltılmış çöp kovaları ertesi gün tekrar doluyor.](/fhaber/images/uploads/12.-fotoğraf.jpg)
+
+Hazırlayan: İdil Nisa KETEN
