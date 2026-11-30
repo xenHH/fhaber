@@ -1,10 +1,10 @@
 ---
-title: "TIBBİ ATIK YÖNETİMİNDE HALK SAĞLIĞI VE ÇEVRESEL RİSKLER: Prof. Dr. Murat
+title: "TIBBİ ATIK YÖNETİMİNDE HALK SAĞLIĞI VE ÇEVRESEL RİSKLER: Doç. Dr. Murat
   Soyseven: “Öncelikli hedef, atığı kaynağında en aza indirmek”"
 spot: >
   Sağlık kuruluşlarında ve laboratuvarlarda ortaya çıkan tıbbi atıkların yanlış
   yönetilmesi, insan sağlığı ve çevre açısından ciddi riskler oluşturuyor.
-  Anadolu Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu Öğretim Üyesi Prof.
+  Anadolu Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu Öğretim Üyesi Doç.
   Dr. Murat Soyseven, atıkların kaynağında ayrıştırılmasının önemine dikkat
   çekerek çevre dostu laboratuvar uygulamalarının yaygınlaştırılması gerektiğini
   vurguladı.
@@ -17,7 +17,7 @@ gallery:
   - /fhaber/images/uploads/dsc_0438.jpg
   - /fhaber/images/uploads/dsc_0449.jpg
 ---
-Hastanelerde kullanılan enjektörler, laboratuvarlarda analizler sırasında ortaya çıkan kimyasal çözeltiler ve kullanım süresi dolmuş ilaçlar, sağlık kuruluşlarında oluşan farklı atık türleri arasında yer alıyor. Bu atıkların doğru şekilde ayrıştırılmaması, toplanmaması ve bertaraf edilmemesi hem sağlık çalışanları hem de çevre açısından tehlike oluşturabiliyor. Anadolu Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu Öğretim Üyesi Prof. Dr. Murat Soyseven, tıbbi atıkların yönetiminde karşılaşılan riskleri, laboratuvarlarda uygulanan yöntemleri ve atık miktarının azaltılmasına yönelik çalışmaları anlattı.
+Hastanelerde kullanılan enjektörler, laboratuvarlarda analizler sırasında ortaya çıkan kimyasal çözeltiler ve kullanım süresi dolmuş ilaçlar, sağlık kuruluşlarında oluşan farklı atık türleri arasında yer alıyor. Bu atıkların doğru şekilde ayrıştırılmaması, toplanmaması ve bertaraf edilmemesi hem sağlık çalışanları hem de çevre açısından tehlike oluşturabiliyor. Anadolu Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu Öğretim Üyesi Doç. Dr. Murat Soyseven, tıbbi atıkların yönetiminde karşılaşılan riskleri, laboratuvarlarda uygulanan yöntemleri ve atık miktarının azaltılmasına yönelik çalışmaları anlattı.
 
 **“Atıkların doğru yönetilmesinde temel ilke, kaynağında ayrıştırılmasıdır”**
 
