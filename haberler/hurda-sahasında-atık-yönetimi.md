@@ -40,6 +40,12 @@ gallery:
   - /fhaber/images/uploads/img-9.jpg
   - /fhaber/images/uploads/img-10.jpg
   - /fhaber/images/uploads/img-11.jpg
+captioned_gallery:
+  - image: /fhaber/images/uploads/img-1.jpeg
+    caption: Yerleşim alanındaki belediye çöp konteyneri ve yanına bırakılan
+      elektrikli ev aleti kutusu ile ambalaj atıkları. Kentsel yaşamda gündelik
+      tüketim faaliyetleri sonucunda ortaya çıkan farklı türdeki atıkların ilk
+      biriktiği noktayı ve ayrıştırma sürecinin başlangıcını gösteriyor.
 ---
 Hazırlayan: Berke DERMAN
 
