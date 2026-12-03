@@ -48,9 +48,6 @@ captioned_gallery:
   - image: /fhaber/images/uploads/9-dsc_0827.jpg
     caption: Arş. Gör. Şerifali Güngör yürüttüğü çalışma sonucunda ortaya çıkan
       tehlikeli ve cam atıklar.
-  - image: /fhaber/images/uploads/10-dsc_0889.jpg
-    caption: Eczacılık Fakültesinde laboratuvar çalışmalarını gerçekleştiren Arş.
-      Gör. Şerifali GÜNGÖR.
   - caption: Fakültede bulunan bir başka laboratuvarda Öğr. Gör. Büşra Korkut
       Çelikateş ve Arş. Gör. Merve Güven, Eczacılık Fakültesindeki laboratuvar
       çalışmalarını birlikte yürütüyor.
@@ -90,8 +87,6 @@ captioned_gallery:
 ![Laboratuvar çalışmasında kullanılan enjeksiyon malzemesi ve bunların biriktirildiği özel atık kutusu. Kesici ve delici özellik taşıyan atıkların uygun kutularda toplanması, olası yaralanma ve bulaşma risklerinin önlenmesi açısından önem taşıyor.](/fhaber/images/uploads/8-dsc_0853.jpg)
 
 ![Arş. Gör. Şerifali Güngör yürüttüğü çalışma sonucunda ortaya çıkan tehlikeli ve cam atıklar.](/fhaber/images/uploads/9-dsc_0827.jpg)
-
-![Eczacılık Fakültesinde laboratuvar çalışmalarını gerçekleştiren Arş. Gör. Şerifali GÜNGÖR.](/fhaber/images/uploads/10-dsc_0889.jpg)
 
 ![Fakültede bulunan bir başka laboratuvarda Öğr. Gör. Büşra Korkut Çelikateş ve Arş. Gör. Merve Güven, Eczacılık Fakültesindeki laboratuvar çalışmalarını birlikte yürütüyor.](/fhaber/images/uploads/11-dsc_0771.jpg)
 
