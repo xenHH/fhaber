@@ -980,9 +980,10 @@ footer ul {
   }
 }
 
-/* MANŞET FOTOĞRAFI: KIRPMA OLMADAN TAMAMI GÖRÜNSÜN */
+/* MANŞET FOTOĞRAFI: KARTI DOLDURAN KAPAK GÖRÜNÜMÜ */
 .hero-img {
-  object-fit: contain;
-  object-position: center;
-  background: var(--surface);
+  width: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  background: transparent;
 }
