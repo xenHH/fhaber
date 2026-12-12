@@ -17,7 +17,7 @@ spot: Eskişehir’de faaliyet gösteren Benli Geri Dönüşüm’ün yetkilisi 
   tutulması açısından belirleyici bir rol oynuyor.
 section: gazete
 category: metal
-image: /fhaber/images/uploads/hasan-öztürk.jpg
+image: /fhaber/images/uploads/hasan-öztürk-a.jpg
 ---
 ## Tehlikeli atıktan ikincil ham maddeye: Kauçuk ve raylı sistemler
 
