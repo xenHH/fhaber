@@ -1,26 +1,12 @@
 ---
 title: "Hurda Sahasında Atık Yönetimi "
-spot: Kentsel yaşamın hızlanması, sanayi üretiminin çeşitlenmesi ve gündelik
-  tüketim alışkanlıklarının artmasıyla birlikte kullanım ömrünü tamamlayan çok
-  sayıda metal malzeme, elektrikli ev aleti, elektronik cihaz, inşaat kalıntısı
-  ve evsel atık ortaya çıkmaktadır. Mahalle aralarındaki konteynerlerden
-  başlayarak kentin boş ve açık alanlarına kontrolsüz şekilde bırakıldığında
-  toprak ve su kirliliğine, tehlikeli madde sızıntılarına, çevre ve görüntü
-  kirliliğine ve ciddi hammadde kayıplarına yol açan bu atıkların düzenli
-  biçimde toplanması, türlerine göre ayrıştırılması ve yeniden üretim döngüsüne
-  kazandırılması hem doğal çevrenin korunması hem de kaynak verimliliği
-  açısından büyük önem taşımaktadır. Hurda toplama ve ayrıştırma sahaları,
-  gündelik yaşamda ve sanayide atık hâline gelen bu malzemelerin yeniden
-  kullanılabilir hammaddeye dönüştüğü ilk ve en kritik durak olma özelliği
-  göstermektedir. Bu foto-röportaj, Eskişehir’de yerleşim alanlarındaki atık
-  birikimlerinden ve kontrolsüz açık alan döküntülerinden başlayarak bir hurda
-  toplama ve ayrıştırma sahasındaki metal ve elektronik atık yönetimi
-  aşamalarını fotoğraflarla ele almaktadır. Kareler, atıkların kent içinde ilk
-  oluştuğu ve biriktiği noktalardan sahaya kabulüne, ağır iş makineleriyle
-  taşınmasına, preslenerek hacimlerinin küçültülmesine ve içeriklerindeki
-  madenlere göre ayrıştırılmasına kadar uzanan süreci görünür kılarak doğru atık
-  yönetimi ve geri dönüşüm zincirinin sahadaki işleyişine dikkat çekmeyi
-  amaçlamaktadır.
+spot: Kentsel yaşam ve sanayi faaliyetleriyle artan metal, elektronik, inşaat ve
+  evsel atıklar, kontrolsüz bırakıldığında çevre kirliliğine ve hammadde kaybına
+  neden olmaktadır. Hurda toplama ve ayrıştırma sahaları, bu atıkların yeniden
+  kullanılabilir hammaddelere dönüştürülmesinde önemli rol oynamaktadır. Bu
+  foto-röportaj, Eskişehir’de atıkların kent içindeki birikiminden başlayarak
+  hurda sahasına taşınması, preslenmesi ve türlerine göre ayrıştırılmasına kadar
+  uzanan geri dönüşüm sürecini fotoğraflarla ele almaktadır.
 section: foto_roportaj
 category: glass
 image: /fhaber/images/uploads/img-1.jpeg
