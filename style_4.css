@@ -987,3 +987,39 @@ footer ul {
   object-position: center 45%;
   background: transparent;
 }
+
+/* F HABER - MANŞET GÖRSELİ SON DÜZELTME */
+.card.hero > img.hero-img {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: 350px !important;
+  min-height: 350px !important;
+  max-height: 350px !important;
+  flex: 0 0 350px !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 16px 0 !important;
+  background: transparent !important;
+}
+
+@media (max-width: 640px) {
+  .card.hero > img.hero-img {
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    flex-basis: 190px !important;
+    margin: 8px 0 !important;
+  }
+}
+
+@media (min-width: 641px) and (max-height: 900px) {
+  .card.hero > img.hero-img {
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    flex-basis: 190px !important;
+    margin: 10px 0 !important;
+  }
+}
