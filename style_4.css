@@ -979,3 +979,10 @@ footer ul {
     line-height: 1.4;
   }
 }
+
+/* MANŞET FOTOĞRAFI: KIRPMA OLMADAN TAMAMI GÖRÜNSÜN */
+.hero-img {
+  object-fit: contain;
+  object-position: center;
+  background: var(--surface);
+}
