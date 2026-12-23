@@ -1,22 +1,26 @@
+/* ==========================================
+   DÖNENCE - GENEL RENK AYARLARI
+========================================== */
+
 :root {
   color-scheme: light;
 
-  --bg: #ffffff;
-  --surface: #eef3f0;
-  --accent: #0e8a5f;
+  --bg: #dcd1cd;
+  --surface: #f6f1ed;
+  --accent: #205463;
   --text: #1c2b25;
   --ink: #04140e;
 
   /* ATIK KATEGORİLERİ */
 
-  --paper: #1d6fe0;
-  --plastic: #f5c400;
-  --glass: #14a44d;
-  --metal: #8a949c;
-  --organic: #8a5a2b;
-  --hazard: #d9262c;
-  --medical: #e11d74;
-  --zero-waste: #009688;
+  --paper: #bd793f;
+  --plastic: #85b5ba;
+  --glass: #426d7b;
+  --metal: #193449;
+  --organic: #efa937;
+  --hazard: #9d402d;
+  --medical: #e77948;
+  --zero-waste: #17625f;
 }
 
 * {
@@ -34,7 +38,13 @@ body {
   color: var(--text);
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   min-height: 100vh;
-  padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
+  padding: env(safe-area-inset-top, 0px) 0
+           env(safe-area-inset-bottom, 0px);
+}
+
+html.default-bg body {
+  background-image: url("images/uploads/zemin.webp");
+  background-size: cover;
 }
 
 h1, h2, h3, .ed {
@@ -42,7 +52,9 @@ h1, h2, h3, .ed {
 }
 
 
-/* GERİ DÖNÜŞÜM KUTULARI */
+/* ==========================================
+   GERİ DÖNÜŞÜM KUTULARI
+========================================== */
 
 .bins {
   display: flex;
@@ -69,7 +81,9 @@ h1, h2, h3, .ed {
 }
 
 
-/* ANA SAYFA VE MENÜ */
+/* ==========================================
+   ANA SAYFA YERLEŞİMİ
+========================================== */
 
 .wrap {
   max-width: 1180px;
@@ -87,6 +101,11 @@ nav {
   border-bottom: 2px solid var(--accent);
 }
 
+
+/* ==========================================
+   DÖNENCE LOGOSU
+========================================== */
+
 .logo {
   display: flex;
   align-items: center;
@@ -96,28 +115,27 @@ nav {
   text-decoration: none;
 }
 
-.logo b {
-  width: 44px;
-  height: 44px;
-  background: var(--accent);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  font-size: 26px;
-  clip-path: polygon(
-    0 0,
-    70% 0,
-    100% 30%,
-    100% 100%,
-    0 100%
-  );
+nav .logo {
+  width: clamp(98px, 12vw, 142px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  justify-content: center;
+  mix-blend-mode: multiply;
 }
 
-.logo span {
-  font-size: 26px;
-  letter-spacing: .18em;
-  font-weight: 900;
+nav .site-logo {
+  width: 175%;
+  height: auto;
+  max-width: none;
+  flex: none;
+  object-fit: contain;
+  display: block;
 }
+
+
+/* ==========================================
+   ÜST MENÜ
+========================================== */
 
 .menu {
   display: flex;
@@ -145,12 +163,15 @@ main {
 }
 
 
-/* HABER KARTLARI */
+/* ==========================================
+   HABER KARTLARI
+========================================== */
 
 .grid {
   display: grid;
   gap: 22px;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns:
+    repeat(auto-fill, minmax(290px, 1fr));
 }
 
 .card {
@@ -229,10 +250,12 @@ main {
 }
 
 
-/* DİNAMİK MANŞET TASARIMI */
+/* ==========================================
+   MANŞET HABERİ
+========================================== */
 
 .hero {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
   border-left: 14px solid var(--c);
   padding: 40px;
   justify-content: flex-start;
@@ -240,7 +263,11 @@ main {
   background: linear-gradient(
     135deg,
     var(--surface) 55%,
-    color-mix(in srgb, var(--c) 30%, var(--surface))
+    color-mix(
+      in srgb,
+      var(--c) 30%,
+      var(--surface)
+    )
   );
 }
 
@@ -248,6 +275,8 @@ main {
   width: 100%;
   height: 350px;
   object-fit: cover;
+  object-position: center;
+  background: transparent;
   margin: 16px 0;
   display: block;
 }
@@ -262,8 +291,25 @@ main {
   max-width: 680px;
 }
 
+.card.hero > img.hero-img {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: 350px !important;
+  min-height: 350px !important;
+  max-height: 350px !important;
+  flex: 0 0 350px !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 16px 0 !important;
+  background: transparent !important;
+}
 
-/* KAYDIRILABİLİR HABER ALANI */
+
+/* ==========================================
+   YATAY HABER KAYDIRMA SİSTEMİ
+========================================== */
 
 .slider-title {
   margin: 60px 0 20px;
@@ -304,12 +350,17 @@ main {
 }
 
 
-/* RENK AYARLARI PANELİ */
+/* ==========================================
+   RENK AYARLARI PANELİ
+========================================== */
 
 #tg {
   position: fixed;
   right: 26px;
-  bottom: calc(86px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(
+    86px + env(safe-area-inset-bottom, 0px)
+  );
+
   z-index: 60;
   background: var(--accent);
   color: #fff;
@@ -331,7 +382,10 @@ main {
 #pn {
   position: fixed;
   right: 26px;
-  bottom: calc(134px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(
+    134px + env(safe-area-inset-bottom, 0px)
+  );
+
   z-index: 60;
   background: #fffffff2;
   backdrop-filter: blur(8px);
@@ -376,13 +430,18 @@ main {
 }
 
 
-/* HABER DETAY SAYFASI */
+/* ==========================================
+   HABER DETAY SAYFASI
+========================================== */
 
 .art {
-  max-width: 780px;
+  max-width: 900px;
   margin: 0 auto;
   background: var(--surface);
-  border-top: 10px solid var(--c, var(--plastic));
+
+  border-top: 10px solid
+    var(--c, var(--plastic));
+
   padding: clamp(22px, 5vw, 56px);
 
   clip-path: polygon(
@@ -412,7 +471,10 @@ main {
 .art .lead {
   font-size: 19px;
   opacity: .9;
-  border-left: 5px solid var(--c, var(--plastic));
+
+  border-left: 5px solid
+    var(--c, var(--plastic));
+
   padding-left: 16px;
   margin-bottom: 24px;
   line-height: 1.55;
@@ -423,7 +485,17 @@ main {
   margin-bottom: 16px;
   font-size: 16px;
   border-style: none;
-  border-color: rgb(255, 215, 0);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 14px 0 4px;
+  font: 800 12px 'Plus Jakarta Sans';
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
 .back {
@@ -445,14 +517,16 @@ main {
   color: #fff;
 }
 
-
-/* HABER METİNLERİ VE GÖRSELLER */
-
 .site-message {
   padding: 25px;
   background: var(--surface);
   line-height: 1.6;
 }
+
+
+/* ==========================================
+   HABER METNİ
+========================================== */
 
 .article-body {
   line-height: 1.85;
@@ -480,17 +554,48 @@ main {
   color: var(--accent);
 }
 
+
+/* ==========================================
+   GAZETE TİPİ İKİ YANA YASLAMA
+========================================== */
+
+.art .article-body[data-align="justify"] > p {
+  text-align: justify;
+  text-align-last: start;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.art .article-body[data-align="left"] > p {
+  text-align: left;
+}
+
+
+/* ==========================================
+   HABER FOTOĞRAFLARI
+========================================== */
+
 .art figure {
   margin: 20px 0 28px;
 }
 
 .art figure img {
+  width: 100%;
   max-width: 100%;
   height: auto;
+  max-height: 560px;
+  display: block;
+  object-fit: cover;
+  border-left: 10px solid var(--c);
+  cursor: zoom-in;
 }
 
-
-/* FOTOĞRAF ALTYAZILARI */
+.art figcaption {
+  font-size: 13px;
+  opacity: .7;
+  padding-top: 8px;
+  line-height: 1.5;
+}
 
 .art .news-figure {
   margin: 20px 0 28px;
@@ -500,6 +605,11 @@ main {
   margin-bottom: 0;
   cursor: zoom-in;
 }
+
+
+/* ==========================================
+   FOTOĞRAF ALTYAZILARI
+========================================== */
 
 .photo-caption {
   display: block;
@@ -514,21 +624,76 @@ main {
   overflow-wrap: anywhere;
 }
 
+.photo-caption:empty {
+  display: none;
+}
 
-/* FOTOĞRAF GALERİSİ */
+
+/* ==========================================
+   METİN İÇİ FOTOĞRAFLAR
+========================================== */
+
+.art .article-body .inline-photo {
+  margin: 20px 0 25px;
+  width: 100%;
+}
+
+.article-body .inline-photo img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  cursor: zoom-in;
+}
+
+.article-body .inline-photo .photo-caption {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 400;
+  color: #68756f;
+  text-align: left;
+  line-height: 1.5;
+  padding: 6px 0;
+  margin: 0;
+}
+
+
+/* ==========================================
+   FOTOĞRAF GALERİSİ
+========================================== */
+
+.gh {
+  margin: 40px 0 14px;
+  font: 800 12px 'Plus Jakarta Sans';
+  letter-spacing: .2em;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 8px;
+}
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 12px;
+  gap: 14px;
   margin: 15px 0;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(200px, 1fr));
 }
 
 .gallery img {
   width: 100%;
-  aspect-ratio: 4/3;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+  display: block;
   cursor: zoom-in;
+  border-bottom: 6px solid var(--c);
+  transition: transform .2s;
+}
+
+.gallery img:hover {
+  transform: translate(-3px, -3px);
 }
 
 .art .gallery-figure {
@@ -539,7 +704,7 @@ main {
 .art .gallery-figure img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4/3;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
   cursor: zoom-in;
@@ -550,7 +715,92 @@ main {
 }
 
 
-/* FOOTER */
+/* ==========================================
+   FOTOĞRAF BÜYÜTME SİSTEMİ
+========================================== */
+
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #000e;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lb.open {
+  display: flex;
+}
+
+.lb img {
+  max-width: 100%;
+  max-height: 100%;
+  border: 4px solid #fff;
+}
+
+.lb button {
+  position: absolute;
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  font: 800 18px sans-serif;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+}
+
+.lb .x {
+  top: 20px;
+  right: 20px;
+}
+
+.lb .pv {
+  left: 16px;
+  top: 50%;
+}
+
+.lb .nx {
+  right: 16px;
+  top: 50%;
+}
+
+
+/* ==========================================
+   YOUTUBE VE VİDEO OYNATICI
+========================================== */
+
+.news-video {
+  width: 100%;
+  margin: 25px 0 30px;
+  overflow: hidden;
+  background: #000;
+
+  border-left: 10px solid
+    var(--c, var(--accent));
+
+  box-sizing: border-box;
+}
+
+.news-video iframe,
+.news-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  background: #000;
+}
+
+.news-video video {
+  object-fit: contain;
+}
+
+
+/* ==========================================
+   FOOTER - ALT BİLGİ ALANI
+========================================== */
 
 footer {
   background: var(--surface);
@@ -562,7 +812,9 @@ footer {
 .fg {
   display: grid;
   gap: 28px;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
 }
 
 footer h5 {
@@ -593,7 +845,9 @@ footer ul {
 }
 
 
-/* INSTAGRAM VE YOUTUBE BAĞLANTILARI */
+/* ==========================================
+   SOSYAL MEDYA BUTONLARI
+========================================== */
 
 .ig {
   display: flex;
@@ -639,49 +893,11 @@ footer ul {
 }
 
 
-/* F HABER LOGOSU */
-
-.site-logo {
-  width: 65px;
-  height: 65px;
-  object-fit: contain;
-  display: block;
-}
-
-
-/* VİDEO OYNATICI TASARIMI */
-
-.news-video {
-  width: 100%;
-  margin: 25px 0 30px;
-  overflow: hidden;
-  background: #000;
-  border-left: 10px solid var(--c, var(--accent));
-  box-sizing: border-box;
-}
-
-.news-video iframe,
-.news-video video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
-  border: 0;
-  background: #000;
-}
-
-.news-video video {
-  object-fit: contain;
-}
-
-
-/* ========================================= */
-/* MOBİL CİHAZ UYUMLULUĞU                    */
-/* ========================================= */
+/* ==========================================
+   MOBİL TELEFON GÖRÜNÜMÜ
+========================================== */
 
 @media (max-width: 640px) {
-
-  /* GENEL SAYFA BOYUTLANDIRMA */
 
   .wrap {
     padding: 0 14px;
@@ -691,16 +907,13 @@ footer ul {
     padding: 18px 0 25px;
   }
 
-
-  /* F HABER LOGOSU */
-
-  .site-logo {
-    width: 50px;
-    height: 50px;
+  nav {
+    justify-content: center;
   }
 
-
-  /* SEKİZ GERİ DÖNÜŞÜM KUTUSU */
+  .menu {
+    justify-content: center;
+  }
 
   .bins {
     padding-left: 8px;
@@ -714,9 +927,6 @@ footer ul {
     min-width: 0;
     height: auto;
   }
-
-
-  /* NORMAL HABER KARTLARI */
 
   .grid {
     grid-template-columns: minmax(0, 1fr);
@@ -744,9 +954,6 @@ footer ul {
     margin-bottom: 5px;
   }
 
-
-  /* MOBİL MANŞET HABERİ */
-
   .hero {
     padding: 16px;
     border-left-width: 7px;
@@ -759,6 +966,14 @@ footer ul {
     object-fit: cover;
   }
 
+  .card.hero > img.hero-img {
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    flex-basis: 190px !important;
+    margin: 8px 0 !important;
+  }
+
   .hero h3 {
     font-size: 24px;
     line-height: 1.2;
@@ -769,9 +984,6 @@ footer ul {
     line-height: 1.5;
   }
 
-
-  /* KATEGORİ ETİKETLERİ */
-
   .tag {
     font-size: 9px;
     padding: 4px 8px;
@@ -781,9 +993,6 @@ footer ul {
   .more {
     font-size: 10px;
   }
-
-
-  /* MOBİL HABER KAYDIRMA ALANI */
 
   .slider-title {
     font-size: 22px;
@@ -804,9 +1013,6 @@ footer ul {
   .news-slider .card-img {
     height: 130px;
   }
-
-
-  /* MOBİL HABER DETAY SAYFASI */
 
   .art {
     padding: 16px;
@@ -836,9 +1042,6 @@ footer ul {
     margin-bottom: 15px;
   }
 
-
-  /* MOBİL FOTOĞRAF ALTYAZILARI */
-
   .art .news-figure {
     margin: 15px 0 20px;
   }
@@ -857,16 +1060,12 @@ footer ul {
     font-size: 10px;
   }
 
-
-  /* MOBİL FOTOĞRAF GALERİSİ */
-
   .gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
     gap: 8px;
   }
-
-
-  /* MOBİL VİDEO OYNATICI */
 
   .news-video {
     margin: 15px 0 20px;
@@ -879,56 +1078,23 @@ footer ul {
     aspect-ratio: 16 / 9;
   }
 
-}
-/* HABER METNİNDE ALTYAZILI FOTOĞRAFLAR */
-.art .article-body .inline-photo {
-  margin: 24px 0;
-  width: 100%;
-}
-.article-body .inline-photo img {
-  width: 100%;
-  height: auto;
-  display: block;
-  margin: 0;
-  cursor: zoom-in;
-}
-.photo-caption:empty { display: none; }
-@media (max-width: 640px) {
-  .art .article-body .inline-photo { margin: 16px 0; }
-}
-/* NORMAL FOTOĞRAFLARIN ALTYAZILARI */
+  .art .article-body .inline-photo {
+    margin: 16px 0;
+  }
 
-.art .article-body .inline-photo {
-  margin: 20px 0 25px;
-  width: 100%;
-}
-
-.article-body .inline-photo img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-}
-
-.article-body .inline-photo .photo-caption {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 12px;
-  font-style: italic;
-  font-weight: 400;
-  color: #68756f;
-  text-align: left;
-  line-height: 1.5;
-  padding: 6px 0;
-  margin: 0;
-}
-
-@media (max-width: 640px) {
   .article-body .inline-photo .photo-caption {
     font-size: 11px;
   }
+
 }
-/* MASAÜSTÜ: MANŞET VE TÜM HABERLERİ AYNI EKRANA SIĞDIRMA */
+
+
+/* ==========================================
+   DİZÜSTÜ VE KÜÇÜK EKRAN AYARLARI
+========================================== */
+
 @media (min-width: 641px) and (max-height: 900px) {
+
   .hero {
     padding: 22px;
     border-left-width: 10px;
@@ -937,6 +1103,14 @@ footer ul {
   .hero-img {
     height: 190px;
     margin: 10px 0;
+  }
+
+  .card.hero > img.hero-img {
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    flex-basis: 190px !important;
+    margin: 10px 0 !important;
   }
 
   .hero h3 {
@@ -978,48 +1152,5 @@ footer ul {
     font-size: 12px;
     line-height: 1.4;
   }
-}
 
-/* MANŞET FOTOĞRAFI: KARTI DOLDURAN KAPAK GÖRÜNÜMÜ */
-.hero-img {
-  width: 100%;
-  object-fit: cover;
-  object-position: center 45%;
-  background: transparent;
-}
-
-/* F HABER - MANŞET GÖRSELİ SON DÜZELTME */
-.card.hero > img.hero-img {
-  display: block !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-  height: 350px !important;
-  min-height: 350px !important;
-  max-height: 350px !important;
-  flex: 0 0 350px !important;
-  object-fit: cover !important;
-  object-position: center center !important;
-  margin: 16px 0 !important;
-  background: transparent !important;
-}
-
-@media (max-width: 640px) {
-  .card.hero > img.hero-img {
-    height: 190px !important;
-    min-height: 190px !important;
-    max-height: 190px !important;
-    flex-basis: 190px !important;
-    margin: 8px 0 !important;
-  }
-}
-
-@media (min-width: 641px) and (max-height: 900px) {
-  .card.hero > img.hero-img {
-    height: 190px !important;
-    min-height: 190px !important;
-    max-height: 190px !important;
-    flex-basis: 190px !important;
-    margin: 10px 0 !important;
-  }
 }
