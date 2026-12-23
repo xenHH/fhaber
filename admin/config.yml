@@ -83,6 +83,13 @@ collections:
         widget: "string"
         required: false
 
+      - label: "İki Yana Yasla"
+        name: "justify"
+        widget: "boolean"
+        default: true
+        required: false
+        hint: "Haber metnini gazete düzeninde sağ ve sol kenarlara eşit şekilde hizalar. Kapatıldığında metin sola hizalanır."
+
       - label: "Haber Metni"
         name: "body"
         widget: "markdown"
