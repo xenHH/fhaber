@@ -6,6 +6,7 @@ media_folder: "images/uploads"
 public_folder: "/fhaber/images/uploads"
 
 collections:
+
   - name: "haberler"
     label: "Haberler"
     folder: "haberler"
@@ -13,13 +14,22 @@ collections:
     slug: "{{slug}}"
 
     fields:
+
+      # HABER BAŞLIĞI
+
       - label: "Haber Başlığı"
         name: "title"
         widget: "string"
 
+
+      # HABER SPOTU
+
       - label: "Spot"
         name: "spot"
         widget: "text"
+
+
+      # YAYIN TÜRÜ
 
       - label: "Yayın Türü"
         name: "section"
@@ -30,6 +40,9 @@ collections:
           - {label: "Röportaj", value: "roportaj"}
           - {label: "Foto Röportaj", value: "foto_roportaj"}
           - {label: "Podcast", value: "podcast"}
+
+
+      # ATIK KATEGORİLERİ
 
       - label: "Atık Kategorisi"
         name: "category"
@@ -44,10 +57,17 @@ collections:
           - {label: "Tıbbi Atıklar", value: "medical"}
           - {label: "Sıfır Atık", value: "zero_waste"}
 
+
+      # KAPAK FOTOĞRAFI
+
       - label: "Haber Fotoğrafı"
         name: "image"
         widget: "image"
         required: false
+        hint: "Haberin veya podcastin kapak fotoğrafını yükleyin."
+
+
+      # KAPAK FOTOĞRAFI ALTYAZISI
 
       - label: "Kapak Fotoğrafı Altyazısı"
         name: "image_caption"
@@ -55,20 +75,30 @@ collections:
         required: false
         hint: "Kapak fotoğrafının altında gösterilecek açıklamayı yazın."
 
+
+      # FOTOĞRAF GALERİSİ
+
       - label: "Fotoğraf Galerisi"
         name: "gallery"
         widget: "list"
         required: false
+
         field:
           label: "Fotoğraf"
           name: "image"
           widget: "image"
 
+
+      # ALTYAZILI FOTOĞRAF GALERİSİ
+
       - label: "Altyazılı Fotoğraf Galerisi"
         name: "captioned_gallery"
         widget: "list"
         required: false
+        hint: "Fotoğrafları açıklamalarıyla birlikte ekleyin. Fotoğraflar slayt gösterisinde de görüntülenebilir."
+
         fields:
+
           - label: "Fotoğraf"
             name: "image"
             widget: "image"
@@ -78,10 +108,26 @@ collections:
             widget: "string"
             required: false
 
+
+      # YOUTUBE VİDEO BAĞLANTISI
+
       - label: "YouTube Video Bağlantısı"
         name: "youtube"
         widget: "string"
         required: false
+        hint: "TV haberi, röportaj veya podcast için YouTube bağlantısını yapıştırın."
+
+
+      # DÖNENCE PODCAST OYNATICISI
+
+      - label: "Podcast Ses Dosyası"
+        name: "audio"
+        widget: "file"
+        required: false
+        hint: "Podcast ses dosyanızı MP3 formatında yükleyin. Dönence oynatıcısı, hareketli ses dalgası ve oynatma hızı seçenekleri otomatik olarak etkinleşir. Bu alan doluysa YouTube oynatıcısı gösterilmez."
+
+
+      # GAZETE TİPİ METİN HİZALAMA
 
       - label: "İki Yana Yasla"
         name: "justify"
@@ -90,11 +136,16 @@ collections:
         required: false
         hint: "Haber metnini gazete düzeninde sağ ve sol kenarlara eşit şekilde hizalar. Kapatıldığında metin sola hizalanır."
 
+
+      # HABER METNİ
+
       - label: "Haber Metni"
         name: "body"
         widget: "markdown"
+
         editor_components:
           - image
           - code-block
           - captioned-image
+
         hint: "Metin içerisinde açıklamalı fotoğraf kullanmak için Altyazılı Fotoğraf seçeneğini seçin."
